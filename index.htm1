@@ -1,1 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Minecraft Plugin</title>
 
+  <style>
+    body {
+      background: #0f0f0f;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .btn {
+      background: lime;
+      color: black;
+      padding: 15px 30px;
+      font-size: 20px;
+      text-decoration: none;
+      border-radius: 10px;
+    }
+
+    .btn:hover {
+      background: #00ff99;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🔥 Minecraft Plugin 1.21.11</h1>
+  <p>Скачай плагин ниже</p>
+
+  <a class="btn" href="https://drive.google.com/uc?export=download&id=1PxlrXFquBjjbYuYI1ftdhW_y4A4LAw-E">
+    ⬇ Скачать плагин
+  </a>
+
+  <p style="margin-top:20px; color:gray;">
+    Установка: закинуть файл в папку plugins
+  </p>
+
+</body>
+</html>
